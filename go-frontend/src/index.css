@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Oswald:wght@200..700&display=swap');
+@import "tailwindcss";
+@theme {
+  --color-primary: #004D40;
+  /* --color-secondary: #4CAF50; */
+  --color-bgColor: #E5E7EB;
+  --color-bodyText: #4B5563;
+}
+
+h1 {
+  font-family: 'Oswald', sans-serif, 'Comfortaa';
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+p, button, label, a {
+  font-family: 'Comfortaa';
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 639px) {
+  h1 {
+    font-size: 20px;
+  }
+}
+
+* {
+  letter-spacing: -0.05em;
+  outline: none;
+  font-family: 'Comfortaa', 'Courier New', Courier, monospace;
+}
+
+.scroll-hidden::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-hidden {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.animate-fill {
+  animation: animateFill 5s;
+}
+
+@keyframes animateFill {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0%);
+  }
+}
